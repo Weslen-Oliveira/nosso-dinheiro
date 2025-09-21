@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Rendimento</title>
+</head>
+<body>
+        <nav class="navFinanca">
+        <div class="divTitulo"><h1>RENDIMENTOS</h1></div>
+        <div class="divLink">
+            <a href="/index.html">Início</a>
+            <a href="gastos.html">Gastos</a>
+            <a href="custoDeVida.html">Custo de vida</a>
+        </div>
+    </nav>
+
+    <div class="divTabela">
+        <table class="tabela" id="tab">
+            <tr class="linhaTabela">
+                <th>NOME</th><th>RENDIMENTO</th><th>SITUAÇÂO</th>
+            </tr>
+            <tr class="linhaTabela">
+                <td>JULIANO</td><td id="juliano">500</td><td><button 
+                    class="btn-situacao btn-pendente" 
+                    data-mes-index="8" 
+                    data-valor="500"
+                    onclick="verificarPagamento(this)">Setembro</button></td>
+            </tr>
+            <tr class="linhaTabela">
+                <td>PAULO</td><td id="paulo">200</td><td><button 
+                    class="btn-situacao btn-pendente" 
+                    data-mes-index="8" data-valor="200" 
+                    onclick="verificarPagamento(this)">Setembro</button></td>
+            </tr>
+            <tr class="linhaTabela">
+                <td>RICARDO</td><td id="ricardo">500</td><td><button 
+                    class="btn-situacao btn-pendente" 
+                    data-mes-index="8" data-valor="500" 
+                    onclick="verificarPagamento(this)">Setembro</button></td>
+            </tr>
+            <tr class="linhaTabela">
+                <td>HORTINHA</td><td id="hortinha1">2400</td><td><button 
+                    class="btn-situacao btn-pendente" 
+                    data-mes-index="8" 
+                    data-valor="2400" 
+                    onclick="verificarPagamento(this)">Setembro</button></td>
+            </tr>
+            <tr class="linhaTabela">
+                <td>DOUGLAS</td><td id="douglas">2000</td><td><button 
+                    class="btn-situacao btn-pendente" 
+                    data-mes-index="8" 
+                    data-valor="2000" 
+                    onclick="verificarPagamento(this)">Setembro</button></td>
+            </tr>
+            <tr class="linhaTabela">
+                <td>HORTINHA</td><td id="hortinha2">2000</td><td><button 
+                    class="btn-situacao btn-pendente" 
+                    data-mes-index="8" 
+                    data-valor="2000" 
+                    onclick="verificarPagamento(this)">Setembro</button></td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="divBtn">
+        <div class="divTituloBtn">
+            <h2 class="tituloCustos" id="resp"></h2>
+        </div>
+        <div class="divButton">
+            <button id="btnGastos" class="btnSomar">SOMAR</button>
+            <button id="btnLimpar"class="btnLimpar">LIMPAR</button>
+        </div>
+    </div>
+
+
+    <script src="../js/Rendimento.js"></script>
+</body>
+</html>

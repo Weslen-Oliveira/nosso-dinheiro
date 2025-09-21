@@ -1,0 +1,121 @@
+.tabelaCusto {
+    max-width: 50%;
+    margin: auto;
+    margin-top: 3em;
+}
+
+.btnSomar {
+    background-color: darkgreen;
+    color: white;
+    padding: 0.5em 1em;
+    border-radius: 0.5em;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.btnLimpar {
+    background-color: darkred;
+    color: white;
+    padding: 0.5em 1em;
+    border-radius: 0.5em;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.tituloCustos {
+    text-align: center;
+    font-size: 2.5em;
+}
+
+.divBtn {
+    max-width: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+    margin-top: 1em;
+    border-radius: 0.5em;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Versão Responsiva */
+@media (max-width: 1200px) {
+    .tabelaCusto,
+    .divBtn {
+        max-width: 70%;
+    }
+}
+
+@media (max-width: 768px) {
+    .tabelaCusto,
+    .divBtn {
+        max-width: 90%;
+    }
+    
+    .tituloCustos {
+        font-size: 2em;
+    }
+    
+    .btnSomar,
+    .btnLimpar {
+        padding: 0.4em 0.8em;
+        font-size: 0.8em;
+    }
+}
+
+@media (max-width: 480px) {
+    .tabelaCusto,
+    .divBtn {
+        max-width: 95%;
+    }
+    
+    .tituloCustos {
+        font-size: 1.7em;
+    }
+    
+    .divBtn {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .divButton{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .btnSomar,
+    .btnLimpar {
+        width: 100%;
+        text-align: center;
+        padding-block: 0.5em;
+    }
+}
+@media (min-width: 340px) {
+    .tabelaCusto,
+    .divBtn {
+        max-width: 95%;
+    }
+    
+    .tituloCustos {
+        font-size: 1.7em;
+    }
+    
+    .divBtn {
+        flex-direction: column;
+        gap: 10px; /* Espaço entre os elementos dentro da .divBtn */
+    }
+    
+    .divButton {
+        flex-direction: column;
+        gap: 10px; /* ADICIONE ESTA LINHA - espaço entre os botões */
+    }
+    
+    .btnSomar,
+    .btnLimpar {
+        width: 100%;
+        text-align: center;
+        padding-block: 0.5em;
+        margin-bottom: 10px; /* ADICIONE ESTA LINHA - espaço abaixo de cada botão */
+    }
+    
+    
+}

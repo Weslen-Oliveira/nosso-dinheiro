@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Gastos</title>
+</head>
+<body>
+        <nav class="navFinanca">
+        <div class="divTitulo"><h1>GASTOS</h1></div>
+        <div class="divLink">
+            <a href="/index.html">Início</a>
+            <a href="rendimento.html">Rendimentos</a>
+            <a href="custoDeVida.html">Custo de vida</a>
+        </div>
+    </nav>
+
+    <div class="divTabela">
+        <table class="tabela" id="tab">
+            <tr class="linhaTabela">
+                <th>LAZER</th><th>IMPREVISTO</th><th>SAÚDE</th><th>DATA</th><th>TOTAL</th>
+            </tr>
+            <tr class="linhaTabela">
+                <td id="lazer"></td><td id="imprevisto"></td><td id="saude"><td id="data"></td></td>
+            </tr>
+        </table>
+    </div>
+    
+    <div class="divBtn">
+        <div class="divTituloBtn">
+            <h2 class="tituloCustos" id="resp1"></h2>
+        </div>
+        <div class="divButton">
+            <button id="btnGastos" class="btnSomar">SOMAR</button>
+            <button id="btnLimpar"class="btnLimpar">LIMPAR</button>
+        </div>
+    </div>
+
+
+    <script src="../js/gastos.js"></script>
+</body>
+</html>

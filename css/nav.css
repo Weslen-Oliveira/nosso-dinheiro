@@ -1,0 +1,241 @@
+ .navFinanca {
+    padding: 1.5em;
+    background-color: darkblue;
+    color: white;
+    font-size: 1em;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+        
+.divTitulo {
+    text-align: center;
+    text-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+        
+.divTitulo h1 {
+    font-size: 2.2em;
+    font-weight: 600;
+}
+        
+.divLink {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 1em;
+}
+        
+.divLink a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.2);
+    transition: background-color 0.3s;
+}
+        
+.divLink a:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+        
+.divTabela {
+    padding: 1em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+        
+    /* ESTILOS DAS BORDAS DA TABELA */
+.tabela, .tabela th, .tabela td {
+    border: 1px solid #d1d5db;
+}
+.tabela th, .tabela td {
+    padding: 12px 15px;
+    text-align: center;
+}
+.tabela th {
+    background-color: darkblue;
+    color: white;
+    font-weight: 600;
+}
+.linhaTabela:nth-child(even) {
+    background-color: #f3f4f6;
+}
+.linhaTabela:hover {
+    background-color: #e5e7eb;
+}
+        
+    /* Estilo para a primeira coluna */
+.tabela td:first-child {
+    font-weight: 500;
+   text-align: left;
+}
+        
+    /* Estilo para valores numéricos */
+.tabela td:nth-child(2),
+.tabela td:nth-child(5),
+.tabela td:nth-child(6) {
+    font-family: 'Courier New', monospace;
+    font-weight: 500;
+}
+.tabela td:nth-child(3) {
+    color: #059669;
+    font-weight: 600;
+}
+.tabela td:nth-child(4) {
+    color: #6366f1;
+}
+/* Estilo do botão de situação */
+        .btn-situacao {
+            padding: 8px 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .btn-pago {
+            background-color: #10b981;
+            color: white;
+        }
+        
+        .btn-pendente {
+            background-color: #ef4444;
+            color: white;
+        }
+         /* Responsividade */
+@media (max-width: 768px) {
+    .navFinanca {
+        padding: 1em;
+        margin-bottom: 1.5em;
+    }
+            
+    .divTitulo h1 {
+        font-size: 1.8em;
+    }
+    .divLink {
+        gap: 10px;
+    }
+    .divLink a {
+        padding: 6px 12px;
+        font-size: 0.9em;
+    }
+    .tabela th, .tabela td {
+        padding: 8px 10px;
+        font-size: 0.9em;
+    }
+    .btn-situacao {
+        padding: 6px 10px;
+        min-width: 80px;
+        font-size: 0.9em;
+    }
+}
+        
+@media (max-width: 480px) {
+    .navFinanca {
+        padding: 0.8em;
+        margin-bottom: 1.5em;
+        border-radius: 6px;
+    }
+    .divTitulo h1 {
+        font-size: 1.5em;
+    }
+    .divLink {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+    .divLink a {
+        width: 100%;
+        text-align: center;
+    }
+    .divTabela {
+        padding: 0.5em;
+    }
+    .tabela th, .tabela td {
+        padding: 6px 8px;
+        font-size: 0.85em;
+    }
+    .btn-situacao {
+        padding: 5px 8px;
+        min-width: 70px;
+        font-size: 0.85em;
+    }
+}
+    /* Correção específica para telas menores que 450px */
+@media (max-width: 450px) {
+    .navFinanca {
+        padding: 0.7em;
+        margin: 0 auto 1em auto;
+        width: calc(100% - 16px); /* Ajuste fino para garantir que não haja margens */
+        border-radius: 5px;
+    }
+    .divTitulo h1 {
+        font-size: 1.4em;
+    }
+    .divLink a {
+        padding: 5px 10px;
+        font-size: 0.85em;
+    }
+    .divTabela {
+        padding: 0.3em;
+    }
+    .table-container {
+        border-radius: 5px;
+    }
+    .tabela th, .tabela td {
+        padding: 5px 6px;
+        font-size: 0.8em;
+    }
+    .btn-situacao {
+        padding: 4px 6px;
+        min-width: 65px;
+        font-size: 0.8em;
+    }
+}
+    /* Melhorias para telas muito pequenas (menos de 360px) */
+@media (max-width: 360px) {
+    .navFinanca {
+        padding: 0.6em;
+        margin: 0 auto 0.8em auto;
+        width: calc(100% - 10px);
+    }
+    .divTitulo h1 {
+        font-size: 1.3em;
+    }
+    .tabela th, .tabela td {
+        padding: 4px 5px;
+        font-size: 0.75em;
+    }
+    .btn-situacao {
+        padding: 3px 5px;
+        min-width: 60px;
+        font-size: 0.75em;
+    }
+}
+    /* Melhorias para impressão */
+@media print {
+    .navFinanca {
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+    .divLink {
+        display: none;
+    }
+    .tabela {
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+    .btn-situacao {
+        border: 1px solid #000;
+        color: #000 !important;
+        background-color: transparent !important;
+    }
+}
